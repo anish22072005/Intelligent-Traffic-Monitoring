@@ -1,0 +1,13 @@
+
+
+
+
+DISTANCE_METERS = 10.0
+
+
+CAMERA_ID = "CAM_01"
+
+
+
+
+MOVEMENT_DIRECTION = "both"
